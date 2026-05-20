@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+logos/
+logo_collection_log.txt
+logo_failed.xlsx
